@@ -1,19 +1,7 @@
-pipeline {
-    agent any
-    environment { 
-        DEPLOY_TO = 'production'
-    }
-    stages {
-        stage('Welcome Step') {
-            when { 
-                allOf { 
-	        equals(actual: currentBuild.number, expected: 1)
-environment name: 'DEPLOY_TO', value: 'production'
-                } 
-            }
-            steps { 
-                echo 'Welcome to DevOps Bootcamp'
-            }
-        }
-    }
-}
+ls -l
+git checkout newbranch    # Branch must be created first
+touch testing
+git add testing
+git commit -m "Add testing lang"
+git push
+
